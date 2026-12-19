@@ -264,11 +264,9 @@ Em um cenário profissional de auditoria, listas maiores e mais realistas seriam
 │   ├── usuarios.txt
 │   └── senhas.txt
 ├── scripts/
-│   ├── 01_ftp_bruteforce.sh
-│   ├── 02_dvwa_bruteforce.sh
-│   └── 03_smb_spraying.sh
-└── images/
-    └── (capturas de tela do processo, opcional)
+    ├── 01_ftp_bruteforce.sh
+    ├── 02_dvwa_bruteforce.sh
+    └── 03_smb_spraying.sh
 ```
 
 ---
